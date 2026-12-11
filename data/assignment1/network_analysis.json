@@ -1,0 +1,679 @@
+{
+  "assignment": "SECB3103 Assignment 1 \u2014 Task 3",
+  "seed_protein": "PCNA",
+  "computed_date_iso": "2026-12-09T04:32:27.577899+00:00",
+  "computed_date_display": "2026-12-09 04:32:27 UTC",
+  "graph_summary": {
+    "node_count": 21,
+    "edge_count": 76,
+    "density": 0.3619,
+    "is_connected": true,
+    "connected_components": 1,
+    "average_degree": 7.24,
+    "min_degree": 1,
+    "max_degree": 20,
+    "average_clustering": 0.7332,
+    "diameter": 2,
+    "average_shortest_path_length": 1.6381,
+    "min_edge_score": 0.702,
+    "max_edge_score": 0.999,
+    "mean_edge_score": 0.899
+  },
+  "centrality_metadata": {
+    "degree_centrality": {
+      "label": "Degree",
+      "nx_function": "nx.degree_centrality(G)",
+      "interpretation": "Counts direct partners; identifies local hubs often essential for cell survival or disease pathways."
+    },
+    "betweenness_centrality": {
+      "label": "Betweenness",
+      "nx_function": "nx.betweenness_centrality(G)",
+      "interpretation": "Measures frequency on shortest paths; identifies bottleneck connectors linking functional modules."
+    },
+    "closeness_centrality": {
+      "label": "Closeness",
+      "nx_function": "nx.closeness_centrality(G)",
+      "interpretation": "Inverse average distance to all other nodes; reflects rapid signaling and regulatory reach."
+    },
+    "eigenvector_centrality": {
+      "label": "Eigenvector",
+      "nx_function": "nx.eigenvector_centrality(G)",
+      "interpretation": "Scores connections to other highly connected hubs rather than treating all neighbors equally."
+    },
+    "pagerank": {
+      "label": "PageRank",
+      "nx_function": "nx.pagerank(G)",
+      "interpretation": "Ranks influence recursively based on neighbor importance and link structure."
+    }
+  },
+  "top_rankings": {
+    "degree_centrality": [
+      {
+        "gene": "PCNA",
+        "role": "Seed",
+        "value": 1.0,
+        "degree": 20
+      },
+      {
+        "gene": "CDK2",
+        "role": "Partner",
+        "value": 0.55,
+        "degree": 11
+      },
+      {
+        "gene": "CDT1",
+        "role": "Partner",
+        "value": 0.55,
+        "degree": 11
+      },
+      {
+        "gene": "EXO1",
+        "role": "Partner",
+        "value": 0.55,
+        "degree": 11
+      },
+      {
+        "gene": "LIG1",
+        "role": "Partner",
+        "value": 0.55,
+        "degree": 11
+      }
+    ],
+    "betweenness_centrality": [
+      {
+        "gene": "PCNA",
+        "role": "Seed",
+        "value": 0.472857,
+        "degree": 20
+      },
+      {
+        "gene": "CDT1",
+        "role": "Partner",
+        "value": 0.05619,
+        "degree": 11
+      },
+      {
+        "gene": "CDK2",
+        "role": "Partner",
+        "value": 0.041278,
+        "degree": 11
+      },
+      {
+        "gene": "EXO1",
+        "role": "Partner",
+        "value": 0.028596,
+        "degree": 11
+      },
+      {
+        "gene": "RFC2",
+        "role": "Partner",
+        "value": 0.020138,
+        "degree": 10
+      }
+    ],
+    "closeness_centrality": [
+      {
+        "gene": "PCNA",
+        "role": "Seed",
+        "value": 1.0,
+        "degree": 20
+      },
+      {
+        "gene": "CDK2",
+        "role": "Partner",
+        "value": 0.689655,
+        "degree": 11
+      },
+      {
+        "gene": "CDT1",
+        "role": "Partner",
+        "value": 0.689655,
+        "degree": 11
+      },
+      {
+        "gene": "EXO1",
+        "role": "Partner",
+        "value": 0.689655,
+        "degree": 11
+      },
+      {
+        "gene": "LIG1",
+        "role": "Partner",
+        "value": 0.689655,
+        "degree": 11
+      }
+    ],
+    "eigenvector_centrality": [
+      {
+        "gene": "PCNA",
+        "role": "Seed",
+        "value": 0.396291,
+        "degree": 20
+      },
+      {
+        "gene": "LIG1",
+        "role": "Partner",
+        "value": 0.311129,
+        "degree": 11
+      },
+      {
+        "gene": "EXO1",
+        "role": "Partner",
+        "value": 0.302157,
+        "degree": 11
+      },
+      {
+        "gene": "FEN1",
+        "role": "Partner",
+        "value": 0.295127,
+        "degree": 10
+      },
+      {
+        "gene": "RPA1",
+        "role": "Partner",
+        "value": 0.281656,
+        "degree": 10
+      }
+    ],
+    "pagerank": [
+      {
+        "gene": "PCNA",
+        "role": "Seed",
+        "value": 0.144101,
+        "degree": 20
+      },
+      {
+        "gene": "CDK2",
+        "role": "Partner",
+        "value": 0.068138,
+        "degree": 11
+      },
+      {
+        "gene": "CDT1",
+        "role": "Partner",
+        "value": 0.06663,
+        "degree": 11
+      },
+      {
+        "gene": "EXO1",
+        "role": "Partner",
+        "value": 0.06523,
+        "degree": 11
+      },
+      {
+        "gene": "LIG1",
+        "role": "Partner",
+        "value": 0.063377,
+        "degree": 11
+      }
+    ]
+  },
+  "layout": {
+    "PCNA": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "RFC2": {
+      "x": 0.677084,
+      "y": -0.196374
+    },
+    "CCND1": {
+      "x": -0.633873,
+      "y": 0.114861
+    },
+    "MSH2": {
+      "x": 0.729571,
+      "y": 0.2082
+    },
+    "RPA1": {
+      "x": 0.544561,
+      "y": 0.04234
+    },
+    "CDK4": {
+      "x": -0.767293,
+      "y": -0.158387
+    },
+    "CHTF18": {
+      "x": 0.326909,
+      "y": -0.64362
+    },
+    "CCNE1": {
+      "x": -0.659181,
+      "y": -0.387408
+    },
+    "LIG1": {
+      "x": 0.281826,
+      "y": -0.339
+    },
+    "POLD3": {
+      "x": 0.681963,
+      "y": -0.47165
+    },
+    "CDK2": {
+      "x": -0.226244,
+      "y": -0.057378
+    },
+    "SPRTN": {
+      "x": 1.0,
+      "y": -0.305961
+    },
+    "PCLAF": {
+      "x": -0.343585,
+      "y": 0.899164
+    },
+    "CDT1": {
+      "x": -0.172659,
+      "y": -0.309803
+    },
+    "CHAF1A": {
+      "x": -0.402156,
+      "y": -0.860196
+    },
+    "FEN1": {
+      "x": 0.41256,
+      "y": -0.189022
+    },
+    "MCM7": {
+      "x": 0.126579,
+      "y": 0.16427
+    },
+    "USP1": {
+      "x": 0.145648,
+      "y": 0.932855
+    },
+    "EXO1": {
+      "x": 0.300636,
+      "y": -0.019396
+    },
+    "DTL": {
+      "x": -0.141274,
+      "y": 0.454491
+    },
+    "GADD45A": {
+      "x": -0.858789,
+      "y": 0.600197
+    }
+  },
+  "edges": [
+    {
+      "source": "CCND1",
+      "target": "CDK2",
+      "score": 0.999
+    },
+    {
+      "source": "CCND1",
+      "target": "CDK4",
+      "score": 0.999
+    },
+    {
+      "source": "CCNE1",
+      "target": "CDK2",
+      "score": 0.999
+    },
+    {
+      "source": "CDK4",
+      "target": "CCNE1",
+      "score": 0.999
+    },
+    {
+      "source": "CDT1",
+      "target": "DTL",
+      "score": 0.999
+    },
+    {
+      "source": "CDT1",
+      "target": "MCM7",
+      "score": 0.999
+    },
+    {
+      "source": "LIG1",
+      "target": "FEN1",
+      "score": 0.999
+    },
+    {
+      "source": "MSH2",
+      "target": "EXO1",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "CCND1",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "CCNE1",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "CDK2",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "CDK4",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "CDT1",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "CHAF1A",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "CHTF18",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "DTL",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "EXO1",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "FEN1",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "GADD45A",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "LIG1",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "MCM7",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "MSH2",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "PCLAF",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "POLD3",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "RFC2",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "RPA1",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "SPRTN",
+      "score": 0.999
+    },
+    {
+      "source": "PCNA",
+      "target": "USP1",
+      "score": 0.999
+    },
+    {
+      "source": "RFC2",
+      "target": "CHTF18",
+      "score": 0.999
+    },
+    {
+      "source": "CDK2",
+      "target": "CDT1",
+      "score": 0.998
+    },
+    {
+      "source": "CDK4",
+      "target": "CDK2",
+      "score": 0.998
+    },
+    {
+      "source": "MSH2",
+      "target": "FEN1",
+      "score": 0.988
+    },
+    {
+      "source": "RPA1",
+      "target": "MCM7",
+      "score": 0.987
+    },
+    {
+      "source": "RFC2",
+      "target": "RPA1",
+      "score": 0.956
+    },
+    {
+      "source": "POLD3",
+      "target": "FEN1",
+      "score": 0.955
+    },
+    {
+      "source": "FEN1",
+      "target": "EXO1",
+      "score": 0.953
+    },
+    {
+      "source": "RPA1",
+      "target": "FEN1",
+      "score": 0.948
+    },
+    {
+      "source": "MSH2",
+      "target": "RPA1",
+      "score": 0.947
+    },
+    {
+      "source": "POLD3",
+      "target": "SPRTN",
+      "score": 0.947
+    },
+    {
+      "source": "RPA1",
+      "target": "CDK2",
+      "score": 0.945
+    },
+    {
+      "source": "RPA1",
+      "target": "EXO1",
+      "score": 0.928
+    },
+    {
+      "source": "EXO1",
+      "target": "DTL",
+      "score": 0.927
+    },
+    {
+      "source": "RFC2",
+      "target": "FEN1",
+      "score": 0.917
+    },
+    {
+      "source": "LIG1",
+      "target": "POLD3",
+      "score": 0.912
+    },
+    {
+      "source": "LIG1",
+      "target": "EXO1",
+      "score": 0.894
+    },
+    {
+      "source": "RPA1",
+      "target": "POLD3",
+      "score": 0.879
+    },
+    {
+      "source": "LIG1",
+      "target": "CDK2",
+      "score": 0.875
+    },
+    {
+      "source": "RFC2",
+      "target": "EXO1",
+      "score": 0.875
+    },
+    {
+      "source": "CHTF18",
+      "target": "LIG1",
+      "score": 0.873
+    },
+    {
+      "source": "FEN1",
+      "target": "MCM7",
+      "score": 0.872
+    },
+    {
+      "source": "CDT1",
+      "target": "EXO1",
+      "score": 0.856
+    },
+    {
+      "source": "CDK2",
+      "target": "MCM7",
+      "score": 0.839
+    },
+    {
+      "source": "RFC2",
+      "target": "MCM7",
+      "score": 0.839
+    },
+    {
+      "source": "RFC2",
+      "target": "LIG1",
+      "score": 0.827
+    },
+    {
+      "source": "RFC2",
+      "target": "MSH2",
+      "score": 0.825
+    },
+    {
+      "source": "RPA1",
+      "target": "LIG1",
+      "score": 0.815
+    },
+    {
+      "source": "LIG1",
+      "target": "MCM7",
+      "score": 0.8
+    },
+    {
+      "source": "RFC2",
+      "target": "POLD3",
+      "score": 0.782
+    },
+    {
+      "source": "CCNE1",
+      "target": "CDT1",
+      "score": 0.781
+    },
+    {
+      "source": "CCND1",
+      "target": "CCNE1",
+      "score": 0.756
+    },
+    {
+      "source": "CDK2",
+      "target": "FEN1",
+      "score": 0.752
+    },
+    {
+      "source": "RFC2",
+      "target": "SPRTN",
+      "score": 0.75
+    },
+    {
+      "source": "CDT1",
+      "target": "FEN1",
+      "score": 0.749
+    },
+    {
+      "source": "CDK4",
+      "target": "CDT1",
+      "score": 0.747
+    },
+    {
+      "source": "CHTF18",
+      "target": "CDT1",
+      "score": 0.745
+    },
+    {
+      "source": "MSH2",
+      "target": "LIG1",
+      "score": 0.734
+    },
+    {
+      "source": "POLD3",
+      "target": "EXO1",
+      "score": 0.732
+    },
+    {
+      "source": "CDT1",
+      "target": "CHAF1A",
+      "score": 0.73
+    },
+    {
+      "source": "PCLAF",
+      "target": "DTL",
+      "score": 0.725
+    },
+    {
+      "source": "USP1",
+      "target": "DTL",
+      "score": 0.72
+    },
+    {
+      "source": "CDK2",
+      "target": "EXO1",
+      "score": 0.718
+    },
+    {
+      "source": "CDK2",
+      "target": "DTL",
+      "score": 0.717
+    },
+    {
+      "source": "CHTF18",
+      "target": "EXO1",
+      "score": 0.717
+    },
+    {
+      "source": "RPA1",
+      "target": "SPRTN",
+      "score": 0.717
+    },
+    {
+      "source": "LIG1",
+      "target": "CDT1",
+      "score": 0.709
+    },
+    {
+      "source": "CCND1",
+      "target": "MCM7",
+      "score": 0.702
+    }
+  ]
+}

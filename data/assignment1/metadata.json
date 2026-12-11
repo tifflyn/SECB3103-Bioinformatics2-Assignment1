@@ -1,0 +1,425 @@
+{
+  "assignment": "SECB3103 Assignment 1 \u2014 Task 1",
+  "seed_protein": "PCNA",
+  "matric_last_digit": "1",
+  "retrieval_date_iso": "2026-12-09T00:44:27.927108+00:00",
+  "retrieval_date_display": "2026-12-09 00:44:27 UTC",
+  "parameters": {
+    "species": 9606,
+    "required_score": 700,
+    "partner_limit": 200,
+    "caller_identity": "secb3103_a1_pcna",
+    "target_partner_count": 20,
+    "min_species_count": 3,
+    "max_human_length": 1000
+  },
+  "reference_species": {
+    "9606": {
+      "common_name": "Human",
+      "scientific_name": "Homo sapiens"
+    },
+    "10090": {
+      "common_name": "Mouse",
+      "scientific_name": "Mus musculus"
+    },
+    "10116": {
+      "common_name": "Rat",
+      "scientific_name": "Rattus norvegicus"
+    },
+    "9913": {
+      "common_name": "Bovine",
+      "scientific_name": "Bos taurus"
+    },
+    "9031": {
+      "common_name": "Chicken",
+      "scientific_name": "Gallus gallus"
+    },
+    "8355": {
+      "common_name": "African clawed frog",
+      "scientific_name": "Xenopus laevis"
+    },
+    "7955": {
+      "common_name": "Zebrafish",
+      "scientific_name": "Danio rerio"
+    },
+    "7227": {
+      "common_name": "Fruit fly",
+      "scientific_name": "Drosophila melanogaster"
+    }
+  },
+  "summary": {
+    "raw_seed_partners_count": 200,
+    "candidates_evaluated": 28,
+    "selected_proteins_count": 21,
+    "subnetwork_edges_count": 76,
+    "total_family_sequences": 108
+  },
+  "files": {
+    "metadata": "metadata.json",
+    "seed_partners_raw": "seed_partners_raw.csv",
+    "selected_proteins": "selected_proteins.csv",
+    "subnetwork_21": "subnetwork_21.csv",
+    "families_json": "families.json",
+    "fasta_files": {
+      "PCNA": "fasta/PCNA.fasta",
+      "RFC2": "fasta/RFC2.fasta",
+      "CCND1": "fasta/CCND1.fasta",
+      "MSH2": "fasta/MSH2.fasta",
+      "RPA1": "fasta/RPA1.fasta",
+      "CDK4": "fasta/CDK4.fasta",
+      "CHTF18": "fasta/CHTF18.fasta",
+      "CCNE1": "fasta/CCNE1.fasta",
+      "LIG1": "fasta/LIG1.fasta",
+      "POLD3": "fasta/POLD3.fasta",
+      "CDK2": "fasta/CDK2.fasta",
+      "SPRTN": "fasta/SPRTN.fasta",
+      "PCLAF": "fasta/PCLAF.fasta",
+      "CDT1": "fasta/CDT1.fasta",
+      "CHAF1A": "fasta/CHAF1A.fasta",
+      "FEN1": "fasta/FEN1.fasta",
+      "MCM7": "fasta/MCM7.fasta",
+      "USP1": "fasta/USP1.fasta",
+      "EXO1": "fasta/EXO1.fasta",
+      "DTL": "fasta/DTL.fasta",
+      "GADD45A": "fasta/GADD45A.fasta"
+    }
+  },
+  "filter_log": [
+    {
+      "string_rank": 1,
+      "gene": "RFC2",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P35250",
+      "human_match_type": "primary",
+      "human_length": 354,
+      "species_count": 5,
+      "species": "Human, Mouse, Rat, Bovine, Chicken",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 2,
+      "gene": "CCND1",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P24385",
+      "human_match_type": "primary",
+      "human_length": 295,
+      "species_count": 7,
+      "species": "Human, Mouse, Rat, Bovine, Chicken, African clawed frog, Zebrafish",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 3,
+      "gene": "MSH2",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P43246",
+      "human_match_type": "primary",
+      "human_length": 934,
+      "species_count": 5,
+      "species": "Human, Mouse, Rat, Bovine, Fruit fly",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 4,
+      "gene": "MSH6",
+      "string_score": 0.999,
+      "status": "Rejected",
+      "human_accession": "P52701",
+      "human_match_type": "primary",
+      "human_length": 1360,
+      "species_count": 4,
+      "species": "Human, Mouse, Chicken, Fruit fly",
+      "reason": "Human sequence length 1360 aa (> 1000 aa)"
+    },
+    {
+      "string_rank": 5,
+      "gene": "POLK",
+      "string_score": 0.999,
+      "status": "Rejected",
+      "human_accession": "Q9UBT6",
+      "human_match_type": "primary",
+      "human_length": 870,
+      "species_count": 2,
+      "species": "Human, Mouse",
+      "reason": "Only 2/8 reference species (< 3)"
+    },
+    {
+      "string_rank": 6,
+      "gene": "RPA1",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P27694",
+      "human_match_type": "primary",
+      "human_length": 616,
+      "species_count": 7,
+      "species": "Human, Mouse, Rat, Chicken, African clawed frog, Zebrafish, Fruit fly",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 7,
+      "gene": "CDK4",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P11802",
+      "human_match_type": "primary",
+      "human_length": 303,
+      "species_count": 5,
+      "species": "Human, Mouse, Rat, Bovine, African clawed frog",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 8,
+      "gene": "CHTF18",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "Q8WVB6",
+      "human_match_type": "primary",
+      "human_length": 975,
+      "species_count": 3,
+      "species": "Human, Mouse, African clawed frog",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 9,
+      "gene": "CCNE1",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P24864",
+      "human_match_type": "primary",
+      "human_length": 410,
+      "species_count": 5,
+      "species": "Human, Mouse, Rat, Chicken, Zebrafish",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 10,
+      "gene": "EP300",
+      "string_score": 0.999,
+      "status": "Rejected",
+      "human_accession": "Q09472",
+      "human_match_type": "primary",
+      "human_length": 2414,
+      "species_count": 2,
+      "species": "Human, Mouse",
+      "reason": "Only 2/8 reference species (< 3); Human sequence length 2414 aa (> 1000 aa)"
+    },
+    {
+      "string_rank": 11,
+      "gene": "LIG1",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P18858",
+      "human_match_type": "primary",
+      "human_length": 919,
+      "species_count": 4,
+      "species": "Human, Mouse, Rat, African clawed frog",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 12,
+      "gene": "POLD3",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "Q15054",
+      "human_match_type": "primary",
+      "human_length": 466,
+      "species_count": 5,
+      "species": "Human, Mouse, Bovine, Chicken, Fruit fly",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 13,
+      "gene": "RAD18",
+      "string_score": 0.999,
+      "status": "Rejected",
+      "human_accession": "Q9NS91",
+      "human_match_type": "primary",
+      "human_length": 495,
+      "species_count": 2,
+      "species": "Human, Mouse",
+      "reason": "Only 2/8 reference species (< 3)"
+    },
+    {
+      "string_rank": 14,
+      "gene": "MSH3",
+      "string_score": 0.999,
+      "status": "Rejected",
+      "human_accession": "P20585",
+      "human_match_type": "primary",
+      "human_length": 1137,
+      "species_count": 2,
+      "species": "Human, Mouse",
+      "reason": "Only 2/8 reference species (< 3); Human sequence length 1137 aa (> 1000 aa)"
+    },
+    {
+      "string_rank": 15,
+      "gene": "CDK2",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P24941",
+      "human_match_type": "primary",
+      "human_length": 298,
+      "species_count": 6,
+      "species": "Human, Mouse, Rat, Bovine, African clawed frog, Fruit fly",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 16,
+      "gene": "SPRTN",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "Q9H040",
+      "human_match_type": "primary",
+      "human_length": 489,
+      "species_count": 6,
+      "species": "Human, Mouse, Rat, Bovine, African clawed frog, Zebrafish",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 17,
+      "gene": "PCLAF",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "Q15004",
+      "human_match_type": "primary",
+      "human_length": 111,
+      "species_count": 5,
+      "species": "Human, Mouse, Rat, Bovine, African clawed frog",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 18,
+      "gene": "CDT1",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "Q9H211",
+      "human_match_type": "primary",
+      "human_length": 546,
+      "species_count": 3,
+      "species": "Human, Mouse, African clawed frog",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 19,
+      "gene": "CHAF1A",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "Q13111",
+      "human_match_type": "primary",
+      "human_length": 956,
+      "species_count": 5,
+      "species": "Human, Mouse, Bovine, Chicken, Zebrafish",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 20,
+      "gene": "FEN1",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P39748",
+      "human_match_type": "primary",
+      "human_length": 380,
+      "species_count": 7,
+      "species": "Human, Mouse, Rat, Bovine, Chicken, Zebrafish, Fruit fly",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 21,
+      "gene": "MCM7",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P33993",
+      "human_match_type": "primary",
+      "human_length": 719,
+      "species_count": 4,
+      "species": "Human, Mouse, Bovine, Fruit fly",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 22,
+      "gene": "HLTF",
+      "string_score": 0.999,
+      "status": "Rejected",
+      "human_accession": "Q14527",
+      "human_match_type": "primary",
+      "human_length": 1009,
+      "species_count": 2,
+      "species": "Human, Mouse",
+      "reason": "Only 2/8 reference species (< 3); Human sequence length 1009 aa (> 1000 aa)"
+    },
+    {
+      "string_rank": 23,
+      "gene": "POLE",
+      "string_score": 0.999,
+      "status": "Rejected",
+      "human_accession": "Q07864",
+      "human_match_type": "primary",
+      "human_length": 2286,
+      "species_count": 2,
+      "species": "Human, Mouse",
+      "reason": "Only 2/8 reference species (< 3); Human sequence length 2286 aa (> 1000 aa)"
+    },
+    {
+      "string_rank": 24,
+      "gene": "USP1",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "O94782",
+      "human_match_type": "primary",
+      "human_length": 785,
+      "species_count": 4,
+      "species": "Human, Mouse, Rat, Bovine",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 25,
+      "gene": "DNMT1",
+      "string_score": 0.999,
+      "status": "Rejected",
+      "human_accession": "P26358",
+      "human_match_type": "primary",
+      "human_length": 1616,
+      "species_count": 5,
+      "species": "Human, Mouse, Rat, Bovine, Chicken",
+      "reason": "Human sequence length 1616 aa (> 1000 aa)"
+    },
+    {
+      "string_rank": 26,
+      "gene": "EXO1",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "Q9UQ84",
+      "human_match_type": "primary",
+      "human_length": 846,
+      "species_count": 5,
+      "species": "Human, Mouse, African clawed frog, Zebrafish, Fruit fly",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 27,
+      "gene": "DTL",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "Q9NZJ0",
+      "human_match_type": "primary",
+      "human_length": 730,
+      "species_count": 5,
+      "species": "Human, Mouse, Chicken, Zebrafish, Fruit fly",
+      "reason": "Passed all 3 rules"
+    },
+    {
+      "string_rank": 28,
+      "gene": "GADD45A",
+      "string_score": 0.999,
+      "status": "Kept",
+      "human_accession": "P24522",
+      "human_match_type": "primary",
+      "human_length": 165,
+      "species_count": 4,
+      "species": "Human, Mouse, Rat, Bovine",
+      "reason": "Passed all 3 rules"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[theme]
+base = "light"
+primaryColor = "#007C8C"
+backgroundColor = "#FBF3DC"
+secondaryBackgroundColor = "#FFF7DF"
+textColor = "#111111"
+codeBackgroundColor = "#F7ECD2"
+codeTextColor = "#0B4F44"
+codeFontSize = "0.85rem"
+borderColor = "#4A3F2F"
+linkColor = "#005663"
+linkUnderline = false
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.9rem"
+buttonRadius = "999px"
+baseFontSize = 15
+metricValueFontSize = "1.72rem"
+metricValueFontWeight = 800
+headingFontSizes = ["2.3rem", "1.55rem", "1.3rem", "1.04rem", "0.95rem", "0.85rem"]
+headingFontWeights = [800, 750, 700, 700, 650, 650]
+paddingTop = "1.2rem"
+paddingBottom = "3rem"
+
+# Dataframe chrome: light yellow surface, dark outline, crisp black text
+dataframeBorderColor = "#4A3F2F"
+dataframeHeaderBackgroundColor = "#F0DD9E"
+dataframeHeaderTextColor = "#111111"
+
+# Chart palettes
+chartCategoricalColors = ["#007C8C", "#C4146A", "#5E7C00", "#5F35C4", "#A97500", "#0E7B4A", "#2F5DA8"]
+chartSequentialColors = ["#FFF9E8", "#FCF0CE", "#F6E1AE", "#EFD08C", "#E5BC69", "#D6A44E", "#C08A3B", "#A5702E", "#845721", "#5F3D17"]
+chartDivergingColors = ["#6E1230", "#932046", "#B42F5D", "#D04077", "#E96A9B", "#F3E5D2", "#8CC7D4", "#4FA9BE", "#2A8299", "#0F5C70"]
+
+# Semantic colours tuned for light yellow/cream background
+redColor = "#B3261E"
+redBackgroundColor = "#FBE7E4"
+redTextColor = "#5C100B"
+greenColor = "#1E7B3C"
+greenBackgroundColor = "#E5F4E7"
+greenTextColor = "#0F401F"
+blueColor = "#007C8C"
+blueBackgroundColor = "#E2F2F4"
+blueTextColor = "#003D45"
+yellowColor = "#8C6000"
+yellowBackgroundColor = "#FDF1CF"
+yellowTextColor = "#3B2800"
+orangeColor = "#994D00"
+orangeBackgroundColor = "#FCEBDA"
+orangeTextColor = "#4D2600"
+violetColor = "#5F35C4"
+violetBackgroundColor = "#EDE7FB"
+violetTextColor = "#2E1766"
+grayColor = "#4A3F2F"
+grayBackgroundColor = "#F3E6BE"
+grayTextColor = "#111111"

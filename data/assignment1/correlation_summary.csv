@@ -1,0 +1,6 @@
+metric_key,centrality,nx_function,spearman_rho,p_value,interpretation
+degree_centrality,Degree,nx.degree_centrality(G),-0.1265,0.5847,Weak negative (not significant)
+betweenness_centrality,Betweenness,nx.betweenness_centrality(G),-0.0749,0.7469,Weak negative (not significant)
+closeness_centrality,Closeness,nx.closeness_centrality(G),-0.1265,0.5847,Weak negative (not significant)
+eigenvector_centrality,Eigenvector,nx.eigenvector_centrality(G),-0.1715,0.4572,Weak negative (not significant)
+pagerank,PageRank,nx.pagerank(G),-0.1182,0.6099,Weak negative (not significant)
