@@ -26,6 +26,7 @@ from assignment1_network import (
 from assignment1_stats import load_task5_analysis
 from lab1 import render_lab1
 from lab2 import render_lab2
+from sequence_matching import render_sequence_matching
 
 
 st.set_page_config(page_title="Protein Lab Dashboard", page_icon="🧬", layout="wide")
@@ -309,6 +310,7 @@ def load_dashboard_style():
 
         /* Buttons: teal outline by default, deep fill for primary */
         div.stButton > button,
+        div.stDownloadButton > button,
         div.stFormSubmitButton > button,
         [data-testid="stBaseButton-secondary"] {
           background: #FFFDF6 !important;
@@ -325,6 +327,7 @@ def load_dashboard_style():
           box-shadow: 0 2px 6px rgba(146, 112, 40, 0.10) !important;
         }
         div.stButton > button *,
+        div.stDownloadButton > button *,
         div.stFormSubmitButton > button *,
         [data-testid="stBaseButton-secondary"] * {
           color: #00606E !important;
@@ -332,6 +335,7 @@ def load_dashboard_style():
           font-weight: 700 !important;
         }
         div.stButton > button:hover,
+        div.stDownloadButton > button:hover,
         div.stFormSubmitButton > button:hover,
         [data-testid="stBaseButton-secondary"]:hover {
           background: #EFF7F8 !important;
@@ -342,16 +346,19 @@ def load_dashboard_style():
           box-shadow: 0 10px 20px -10px rgba(0, 124, 140, 0.75) !important;
         }
         div.stButton > button:hover *,
+        div.stDownloadButton > button:hover *,
         div.stFormSubmitButton > button:hover *,
         [data-testid="stBaseButton-secondary"]:hover * {
           color: #00454F !important;
           -webkit-text-fill-color: #00454F !important;
         }
         div.stButton > button:active,
+        div.stDownloadButton > button:active,
         div.stFormSubmitButton > button:active {
           transform: translateY(0) !important;
         }
         div.stButton > button:focus,
+        div.stDownloadButton > button:focus,
         div.stFormSubmitButton > button:focus {
           outline: none !important;
           box-shadow: 0 0 0 3px rgba(0, 124, 140, 0.28) !important;
@@ -359,6 +366,7 @@ def load_dashboard_style():
 
         /* Primary action: deep teal fill with cream text (highest contrast) */
         div.stButton > button[data-testid="stBaseButton-primary"],
+        div.stDownloadButton > button[data-testid="stBaseButton-primary"],
         div.stFormSubmitButton > button[data-testid="stBaseButton-primary"],
         [data-testid="stBaseButton-primary"] {
           background: linear-gradient(100deg, #0B7F92 0%, #0E6E80 100%) !important;
@@ -366,9 +374,11 @@ def load_dashboard_style():
           box-shadow: 0 8px 18px -10px rgba(11, 127, 146, 0.85) !important;
         }
         div.stButton > button[data-testid="stBaseButton-primary"] *,
+        div.stDownloadButton > button[data-testid="stBaseButton-primary"] *,
         div.stFormSubmitButton > button[data-testid="stBaseButton-primary"] *,
         [data-testid="stBaseButton-primary"] *,
         div.stButton > button[data-testid="stBaseButton-primary"],
+        div.stDownloadButton > button[data-testid="stBaseButton-primary"],
         div.stFormSubmitButton > button[data-testid="stBaseButton-primary"],
         [data-testid="stBaseButton-primary"] {
           color: var(--deep) !important;
@@ -376,6 +386,7 @@ def load_dashboard_style():
           font-weight: 800 !important;
         }
         div.stButton > button[data-testid="stBaseButton-primary"]:hover,
+        div.stDownloadButton > button[data-testid="stBaseButton-primary"]:hover,
         div.stFormSubmitButton > button[data-testid="stBaseButton-primary"]:hover,
         [data-testid="stBaseButton-primary"]:hover {
           background: linear-gradient(100deg, #0A7284 0%, #0C5F6F 100%) !important;
@@ -383,10 +394,32 @@ def load_dashboard_style():
           transform: translateY(-1px) !important;
         }
         div.stButton > button[data-testid="stBaseButton-primary"]:hover *,
+        div.stDownloadButton > button[data-testid="stBaseButton-primary"]:hover *,
         div.stFormSubmitButton > button[data-testid="stBaseButton-primary"]:hover *,
         [data-testid="stBaseButton-primary"]:hover * {
           color: var(--deep) !important;
           -webkit-text-fill-color: var(--deep) !important;
+        }
+
+        /* File uploader dropzone: cream surface with dark border & readable ink */
+        [data-testid="stFileUploaderDropzone"] {
+          background-color: #FFF9E4 !important;
+          border: 1.5px dashed #4A3F2F !important;
+          border-radius: 14px !important;
+          color: #111111 !important;
+        }
+        [data-testid="stFileUploaderDropzone"] *,
+        [data-testid="stFileUploaderFile"] * {
+          color: #2E2519 !important;
+          -webkit-text-fill-color: #2E2519 !important;
+        }
+        [data-testid="stFileUploaderDropzone"] button {
+          background: #FFFDF6 !important;
+          color: #00606E !important;
+          -webkit-text-fill-color: #00606E !important;
+          border: 1.5px solid rgba(0, 124, 140, 0.45) !important;
+          border-radius: 999px !important;
+          font-weight: 700 !important;
         }
 
         /* Radio pills (top navigator + alignment mode) */
@@ -1961,6 +1994,7 @@ LABS = {
     "Lab 1 · Protein retrieval": render_lab1,
     "Lab 2 · Pairwise alignment": render_lab2,
     "Assignment 1": render_assignment1,
+    "Sequence Matching": render_sequence_matching,
 }
 
 
